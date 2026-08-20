@@ -1,0 +1,5 @@
+backend/vendor
+frontend/node_modules
+backend/storage/logs/*.log
+backend/database/database.sqlite
+.git
